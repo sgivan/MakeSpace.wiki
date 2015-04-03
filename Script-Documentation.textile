@@ -2,6 +2,7 @@ h1. Scripts in MakeSpace
 
 "compressFastq.sh":#rmfastqsh
 "rmFastq.sh":#rmfastqsh
+"sam2bam.sh":#sam2bamsh
 
 h2. compressFastq.sh
 
@@ -25,5 +26,29 @@ h3. Usage
 1. cd to the directory of interest. Below this directory should reside a set of subdirectories containing the fastq files. These directories can contain more subdirectories that contain additional fastq files.
 
 2. ./rmFastq.sh
+
+h2. sam2bam.sh
+
+h3. Purpose
+
+p. The purpose of this script is to compress all the sam files beneath a specific directory. The script recursively traverses each subdirectory and submits a job to a compute cluster using the "openlava":https://github.com/openlava bsub command. For this script to work properly, the sam files must
+have the suffix .sam.
+
+h3. Usage
+
+1. cd to the directory of interest. Below this directory should reside a set of subdirectories containing the sam files. These directories can contain more subdirectories that contain additional sam files.
+2. ./sam2bam.sh
+
+h2. rmSam.sh
+
+h3. Purpose
+
+p. The purpose of this script is to delete sam files beneath a specific directory. The script recursively tarverses each subdirectory and deletes sam files. For this script to work properly, the sam files must have the suffix .sam.
+
+h3. Usage
+
+1. cd to the directory of interest. Below this directory should reside a set of subdirectories containing the sam files. These directories can contain more subdirectories that contain additional sam files.
+
+2. ./rmSam.sh
 
 
