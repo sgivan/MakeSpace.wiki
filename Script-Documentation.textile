@@ -3,6 +3,7 @@ h1. Scripts in MakeSpace
 "compressFastq.sh":#rmfastqsh
 "rmFastq.sh":#rmfastqsh
 "sam2bam.sh":#sam2bamsh
+"rmSam.sh":#rmsamsh
 
 h2. compressFastq.sh
 
