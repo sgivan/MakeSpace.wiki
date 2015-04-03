@@ -16,6 +16,7 @@ h2. rmFastq.sh
 h3. Purpose
 
 p. The purpose of this script is to delete fastq files beneath a specific directory. The script recursively tarverses each subdirectory and deletes fastq files. For this script to work properly, the fastq files must have the suffix .fastq or fq.
+
 h3. Usage
 
 1. cd to the directory of interest. Below this directory should reside a set of subdirectories containing the fastq files. These directories can contain more subdirectories that contain additional fastq files.
