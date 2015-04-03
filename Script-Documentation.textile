@@ -1,5 +1,8 @@
 h1. Scripts in MakeSpace
 
+"compressFastq.sh":#rmfastqsh
+"rmFastq.sh":#rmfastqsh
+
 h2. compressFastq.sh
 
 h3. Purpose
