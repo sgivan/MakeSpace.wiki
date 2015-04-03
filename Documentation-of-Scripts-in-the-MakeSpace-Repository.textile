@@ -1,4 +1,4 @@
-h1. Documentation of Scripts in the MakeSpace Repository
+h1. Scripts in MakeSpace
 
 h2. compressFastq.sh
 
