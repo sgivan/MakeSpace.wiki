@@ -9,7 +9,7 @@ h2. compressFastq.sh
 
 h3. Purpose
 
-p. The purpose of this script is to compress all the fastq files beneath a specific directory. The script recursively traverses each subdirectory and submits a job to a compute cluster using the "openlava":https://github.com/openlava bsub command. For this script to work properly, the fastq files must have the suffix .fastq or fq.
+p. The purpose of this script is to compress all the fastq files beneath a specific directory. The script recursively traverses each subdirectory and submits a job to a compute cluster using the "openlava":https://github.com/openlava/openlava bsub command. For this script to work properly, the fastq files must have the suffix .fastq or fq.
 
 h3. Usage
 
