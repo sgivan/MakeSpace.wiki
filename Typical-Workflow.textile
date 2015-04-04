@@ -1,16 +1,29 @@
 h1. Suggested workflow for MakeSpace Scripts
 
-p. In the following sections, it is assumed that the MakeSpace scripts are in
-your default path.
+p. In the following sections, *it is assumed that the MakeSpace scripts are in
+your default path*.
 
-h2. compressFastq.sh &amp; deleteFastq.sh
+h2. @compressFastq.sh@ &amp; @rmFastq.sh@
 
 <pre lang="Bash">
 
 cd sequences
-/path/to/MakeSpace/bin/compressFastq.sh
+compressFastq.sh
 # wait for jobs to finish
 # verify that fastq files were compressed
-/path/to/MakeSpace/bin/deleteFastq.sh
+rmFastq.sh
 
 </pre>
+
+h2. @sam2bam.sh@ &amp; @rmSam.sh@
+
+<pre lang="Bash">
+
+cd datadirectory
+sam2bam.sh
+# wait for jobs to finish
+# verify that all *sam files -> *.bam files
+rmSam.sh
+
+</pre>
+
