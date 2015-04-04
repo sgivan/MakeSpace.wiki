@@ -1,5 +1,5 @@
 h1. Welcome to the MakeSpace wiki!
 
-p. For documentation of the scripts, see "Script Documentation":https://github.com/sgivan/MakeSpace/wiki/Script_Documentation.
+p. For documentation of the scripts, see "Script Documentation":https://github.com/sgivan/MakeSpace/wiki/Script-Documentation.
 
 
