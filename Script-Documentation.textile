@@ -20,7 +20,7 @@ h2. rmFastq.sh
 
 h3. Purpose
 
-p. The purpose of this script is to delete fastq files beneath a specific directory. The script recursively tarverses each subdirectory and deletes fastq files. For this script to work properly, the fastq files must have the suffix .fastq or fq.
+p. The purpose of this script is to delete fastq files beneath a specific directory. Typically, this script is run after compressFastq.sh to remove the uncompressed fastq files after they've been compressed. The script recursively tarverses each subdirectory and deletes fastq files. For this script to work properly, the fastq files must have the suffix .fastq or fq.
 
 h3. Usage
 
@@ -44,7 +44,7 @@ h2. rmSam.sh
 
 h3. Purpose
 
-p. The purpose of this script is to delete sam files beneath a specific directory. The script recursively tarverses each subdirectory and deletes sam files. For this script to work properly, the sam files must have the suffix .sam.
+p. The purpose of this script is to delete sam files beneath a specific directory. Typically this script is run after sam2bam.sh to remove sam files after they've been converted to bam files. The script recursively tarverses each subdirectory and deletes sam files. For this script to work properly, the sam files must have the suffix .sam.
 
 h3. Usage
 
