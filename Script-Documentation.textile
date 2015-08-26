@@ -5,6 +5,8 @@ h1. Scripts in MakeSpace
 "sam2bam.sh":#sam2bamsh
 "rmSam.sh":#rmsamsh
 
+p. Be sure the MakeSpace "bin" directory is in your $PATH.
+
 h2. compressFastq.sh
 
 h3. Purpose
